@@ -45,3 +45,15 @@ Capacity check used for the third-bus risk: 2 buses x 50 seats, minus 4 escorts 
 - Confirm bus seat count and price.
 - Confirm the party location (Amnon or Eden).
 - Verify the gift price with a current Israeli retailer.
+
+## Trip: local transport (moved out of the artifact, December 2026)
+
+Local transport is no longer a line in the trip budget. It is covered here as a variance item instead.
+
+| Destination | Planning value (NIS) | Note |
+|---|---|---|
+| Paris | 800 | Metro, RER and shuttle for 3 people |
+| London | 1,050 | Travel card and shuttle |
+| Budapest | 450 | Public transport and taxis |
+
+Hotel prices in the artifact are 4-star, 4 nights, one family room. Exchange rates used are rough assumptions (EUR about 4.0 NIS, GBP about 4.6 NIS, USD about 3.6 NIS) and must be checked before any booking.
